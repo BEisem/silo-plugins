@@ -172,7 +172,10 @@ h2 { font-size: 20px; margin: 28px 0 14px; }
 <script>
 (() => {
   const IMG = "https://image.tmdb.org/t/p/";
-  const API = "../api/";
+  // Page is served at <installation>/filmography; the API sits beside it at
+  // <installation>/api/. Built from the page path so a trailing slash or not
+  // both work.
+  const API = location.pathname.replace(/\/filmography\/?$/, "") + "/api/";
   const main = document.getElementById("main");
   const qIn = document.getElementById("q");
   const prefs = load("filmography.prefs") || {};

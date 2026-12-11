@@ -19,7 +19,7 @@ It differs from the original in three ways:
   so the top bar has a link back to the Silo page you came from.
 
 Plugins can't add to Silo's own actor screen, so this is a separate page.
-Deep link: `/filmography/?person=<TMDB id>`. The search box also accepts a
+Deep link: `/filmography?person=<TMDB id>`. The search box also accepts a
 pasted TMDB person URL.
 
 ## Files
@@ -29,7 +29,7 @@ pasted TMDB person URL.
 | `main.go` | Serves the plugin (HTTP routes only) |
 | `app.go` | Config, library matching through Silo's plugin host, caches |
 | `tmdb.go` | TMDB client; merges cast and crew into one credit per title; self-appearance detection; person links |
-| `http.go` | `/filmography/` page with its Content-Security-Policy, and `/api/search`, `/api/person/<id>` |
+| `http.go` | `/filmography` page with its Content-Security-Policy, and `/api/search`, `/api/person/<id>` |
 | `web/filmography.html` | The page (vanilla JS; images load straight from image.tmdb.org) |
 
 ## Security notes

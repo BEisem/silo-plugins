@@ -1,6 +1,6 @@
 {
   "plugin_id": "beisem.filmography",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "checksum": "__CHECKSUM__",
   "silo_api_version": "v1",
   "category": "Metadata",
@@ -26,7 +26,7 @@
     {
       "id": "page",
       "method": "GET",
-      "path": "/filmography/",
+      "path": "/filmography",
       "access": "authenticated",
       "navigable": true,
       "navigation_label": "Filmography",

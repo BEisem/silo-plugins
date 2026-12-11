@@ -318,7 +318,7 @@ func TestRoutes(t *testing.T) {
 		return r
 	}
 	get := func(path string, q map[string]any) *pluginv1.HandleHTTPResponse { return call("GET", path, q, nil) }
-	if r := get("/filmography/", nil); r.StatusCode != 200 || !strings.Contains(string(r.Body), "<title>Filmography</title>") {
+	if r := get("/filmography", nil); r.StatusCode != 200 || !strings.Contains(string(r.Body), "<title>Filmography</title>") {
 		t.Errorf("page = %d", r.StatusCode)
 	}
 	r := get("/api/search", map[string]any{"q": []any{"tom"}})
