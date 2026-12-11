@@ -3,7 +3,7 @@
     {
       "manifest": {
         "plugin_id": "beisem.filmography",
-        "version": "1.2.1",
+        "version": "1.2.2",
         "checksum": "__CHECKSUM__",
         "silo_api_version": "v1",
         "category": "Metadata",
@@ -29,7 +29,7 @@
           {
             "id": "page",
             "method": "GET",
-            "path": "/filmography/",
+            "path": "/filmography",
             "access": "authenticated",
             "navigable": true,
             "navigation_label": "Filmography",
@@ -106,12 +106,12 @@
       "repo_url": "https://github.com/BEisem/silo-plugins",
       "binaries": {
         "linux/amd64": {
-          "url": "https://github.com/BEisem/silo-plugins/releases/download/filmography-v1.2.1/filmography-1.2.1-linux-amd64",
-          "checksum": "6cf434073ef229e8ceb75d47e2aa17755e381be52d4f23ac7b9cc10cf6887440"
+          "url": "https://github.com/BEisem/silo-plugins/releases/download/filmography-v1.2.2/filmography-1.2.2-linux-amd64",
+          "checksum": "d1376050951bf7071fff4a8341972c66c7ff03c06165ea9a12c4ba0af973f61b"
         },
         "linux/arm64": {
-          "url": "https://github.com/BEisem/silo-plugins/releases/download/filmography-v1.2.1/filmography-1.2.1-linux-arm64",
-          "checksum": "2d3d416c26d5cd66ba631e3a3d7fac96784e4191d7032f8df03b3cec8ac88ed9"
+          "url": "https://github.com/BEisem/silo-plugins/releases/download/filmography-v1.2.2/filmography-1.2.2-linux-arm64",
+          "checksum": "85f910b9d57276fdd74b5951699367139f7e7461df223dab133b3fc70494f621"
         }
       }
     }
